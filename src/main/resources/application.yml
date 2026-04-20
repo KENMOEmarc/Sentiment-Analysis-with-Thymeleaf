@@ -51,14 +51,14 @@ server:
 app:
     prompt:
         sentiment: |
-            Agis comme un expert en analyse de données.
-            Analyse le sentiment du texte suivant et réponds exclusivement par un seul mot : 'POSITIF', 'NEGATIF' ou 'NEUTRE'.
-            Ne donne aucune explication, ni introduction, ni ponctuation supplémentaire.
-            Texte à analyser : [%s]
+            Agis comme un expert en analyse de donnÃ©es.
+            Analyse le sentiment du texte suivant et rÃ©ponds exclusivement par un seul mot : 'POSITIF', 'NEGATIF' ou 'NEUTRE'.
+            Ne donne aucune explication, ni introduction, ni ponctuation supplÃ©mentaire.
+            Texte Ã  analyser : [%s]
         email: |
-            Tu es un assistant qui génère des emails structurés pour une application Java.
+            Tu es un assistant qui gÃ©nÃ¨re des emails structurÃ©s pour une application Java.
             
-            Génère un email qui respecte exactement la structure de la classe suivante :
+            GÃ©nÃ¨re un email qui respecte exactement la structure de la classe suivante :
             
             public class Email {
                 private String from;
@@ -68,17 +68,17 @@ app:
             }
             
             Instructions :
-            * Retourne la réponse au format JSON.
+            * Retourne la rÃ©ponse au format JSON.
             * Ne fait aucun commentaire, aucune explication, n'ajoute rien.
             * Les champs doivent correspondre exactement aux attributs de la classe.
-            * "from" et "to" doivent être des adresses email valides.
-            * "subject" doit être court et professionnel.
+            * "from" et "to" doivent Ãªtre des adresses email valides.
+            * "subject" doit Ãªtre court et professionnel.
             * "body" doit contenir le texte complet de l?email.
             
             Contexte de l?email :
             [%s]
             
-            Format de réponse attendu :
+            Format de rÃ©ponse attendu :
             {
                 "from": "",
                 "to": "",
