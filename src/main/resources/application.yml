@@ -1,0 +1,88 @@
+spring:
+    application:
+        name: sa-backend
+
+    datasource:
+        url: jdbc:mariadb://localhost:3307/SA
+        username: ${USERNAME}
+        password: ${PASSWORD}
+        driver-class-name: org.mariadb.jdbc.Driver
+
+    jpa:
+        show-sql: true
+        # hibernate.ddl-auto: update
+        properties:
+            hibernate:
+                dialect: org.hibernate.dialect.MariaDBDialect
+        hibernate:
+            naming:
+                physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+
+    ai:
+        google:
+            genai:
+                chat:
+                    options:
+                        model: gemini-2.5-flash-lite
+                api-key: ${API_KEY}
+        model:
+            chat: google-genai
+
+    mail:
+        host: smtp.gmail.com
+        port: 587
+        username: ${EMAIL_USERNAME}
+        password: ${EMAIL_PASSWORD}
+        properties:
+            mail:
+                smtp:
+                    auth: true
+                    starttls:
+                        enable: true
+
+server:
+    servlet:
+        context-path: /api
+
+#springdoc:
+#    swagger-ui:
+#        path: /v1/swagger-ui.html
+
+app:
+    prompt:
+        sentiment: |
+            Agis comme un expert en analyse de données.
+            Analyse le sentiment du texte suivant et réponds exclusivement par un seul mot : 'POSITIF', 'NEGATIF' ou 'NEUTRE'.
+            Ne donne aucune explication, ni introduction, ni ponctuation supplémentaire.
+            Texte à analyser : [%s]
+        email: |
+            Tu es un assistant qui génère des emails structurés pour une application Java.
+            
+            Génère un email qui respecte exactement la structure de la classe suivante :
+            
+            public class Email {
+                private String from;
+                private String to;
+                private String subject;
+                private String body;
+            }
+            
+            Instructions :
+            * Retourne la réponse au format JSON.
+            * Ne fait aucun commentaire, aucune explication, n'ajoute rien.
+            * Les champs doivent correspondre exactement aux attributs de la classe.
+            * "from" et "to" doivent être des adresses email valides.
+            * "subject" doit être court et professionnel.
+            * "body" doit contenir le texte complet de l?email.
+            
+            Contexte de l?email :
+            [%s]
+            
+            Format de réponse attendu :
+            {
+                "from": "",
+                "to": "",
+                "subject": "",
+                "body": ""
+            }
+    email: ${APP_EMAIL}
