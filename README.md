@@ -1,3 +1,4 @@
+
 # sa-backend
 
 ![Java](https://img.shields.io/badge/Java-17-orange)
@@ -150,6 +151,10 @@ sa-backend/
 ---
 
 ## Captures Ecran
+
+<img width="1920" height="1080" alt="Thymeleaf_Sentiment_Analysis" src="https://github.com/user-attachments/assets/5bd1b801-72df-4156-97f5-97dd9f0358e0" />
+
+<img width="1920" height="1080" alt="sentimentUI" src="https://github.com/user-attachments/assets/7cd8b231-f0a1-4fbd-8182-ba000767226e" />
 
 <img width="1920" height="1080" alt="Screenshot from 2026-03-06 09-48-58" src="https://github.com/user-attachments/assets/abcde29a-9fe8-48ff-9265-a6b5fa57299c" />
 
