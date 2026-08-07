@@ -2,7 +2,9 @@
 # sa-backend
 
 ![Java](https://img.shields.io/badge/Java-17-orange)
+![Spring Boot 3.2.5](https://img.shields.io/badge/Spring%20Boot%203.2.5-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.10-brightgreen)
+![Spring Data JPA](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.8+-red)
 ![MariaDB](https://img.shields.io/badge/MariaDB-Database-blue)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI-yellow)
